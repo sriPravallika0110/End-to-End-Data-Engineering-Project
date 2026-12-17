@@ -36,15 +36,15 @@ Tools Used: Azure Synapse Analytics, Power BI
 
 
 ## Prerequisites
-Azure Account: An active Azure subscription. Create a free Azure account if you don't have one.
-GitHub Account: To access and interact with GitHub APIs.
-Basic Knowledge: Familiarity with Azure services, SQL, Spark, and data engineering concepts.
+**Azure Account**: An active Azure subscription. Create a free Azure account if you don't have one.
+**GitHub Account**: To access and interact with GitHub APIs.
+**Basic Knowledge**: Familiarity with Azure services, SQL, Spark, and data engineering concepts.
 
 
 ## Setup Instructions
 
 
-1. Create an Azure Data Factory Instance
+**1. Create an Azure Data Factory Instance**
 Navigate to Azure Portal:
 
 Log in to the Azure Portal.
@@ -60,7 +60,7 @@ Region: Select your preferred region.
 Click "Review + create" and then "Create".
 
 
-2. Set Up Azure Data Lake Storage Gen2
+**2. Set Up Azure Data Lake Storage Gen2**
 Create Storage Account:
 
 In the Azure Portal, click on "Create a resource".
@@ -84,7 +84,7 @@ silver
 gold
 
 
-3. Configure Linked Services in Azure Data Factory
+**3. Configure Linked Services in Azure Data Factory**
 Access ADF Studio:
 
 Navigate to your Data Factory instance.
@@ -107,7 +107,7 @@ Storage Account Name: Select your storage account.
 Test Connection and Create.
 
 
-4. Create Datasets
+**4. Create Datasets**
 Source Dataset (HTTP):
 
 Go to the "Author" tab.
@@ -132,7 +132,7 @@ Parameters: Add parameters for folderPath and fileName.
 Dynamic Content: Use the parameters in the dataset.
 
 
-5. Build Pipelines
+**5. Build Pipelines**
 Static Pipeline (Initial Setup):
 
 Under "Pipelines", click "+ New pipeline".
@@ -153,9 +153,8 @@ Items: Array of file names (e.g., ["products.csv", "customers.csv"]).
 Inside ForEach:
 Copy Activity: Use parameters to dynamically set relativeURL and sink paths.
 Debug and Publish: Test the dynamic pipeline with multiple files.
-6. Transform Data with Azure Databricks
 
-
+**6. Transform Data with Azure Databricks**
 Create Databricks Workspace:
 
 In the Azure Portal, create an Azure Databricks workspace.
@@ -167,7 +166,7 @@ Perform data cleaning, enrichment, and transformations using Spark.
 Write transformed data to the gold layer.
 
 
-7. Set Up Azure Synapse Analytics
+**7. Set Up Azure Synapse Analytics**
 Create Synapse Workspace:
 
 In the Azure Portal, create an Azure Synapse Analytics workspace.
@@ -178,7 +177,7 @@ Load transformed data from the gold layer into Synapse.
 Create necessary tables and views for analysis.
 
 
-8. Integrate with Power BI
+**8. Integrate with Power BI**
 Connect Synapse to Power BI:
 
 Open Power BI Desktop.
