@@ -17,22 +17,22 @@ This project demonstrates an end-to-end Azure data pipeline using various Azure 
 ## Architecture
 The project follows the **Medallion Architecture**, which organizes data into three distinct layers to maintain quality, scalability, and accessibility:
 
-Bronze (Raw) Layer
-Purpose: To store raw data exactly as received from the source, without any transformations.
+**Bronze (Raw) Layer**
+**Purpose**: To store raw data exactly as received from the source, without any transformations.
 
-Source: GitHub APIs
+**Source**: GitHub APIs
 
-Tools Used: Azure Data Factory
+**Tools Used**: Azure Data Factory
 
-Silver (Transformed) Layer
-Purpose: To clean, transform, and enrich the raw data, making it suitable for analytical use.
+**Silver (Transformed) Layer**
+**Purpose**: To clean, transform, and enrich the raw data, making it suitable for analytical use.
 
-Tools Used: Azure Databricks
+**Tools Used**: Azure Databricks
 
-Gold (Serving) Layer
-Purpose: To deliver refined, analysis-ready data to stakeholders through a data warehouse.
+**Gold (Serving) Layer**
+**Purpose**: To deliver refined, analysis-ready data to stakeholders through a data warehouse.
 
-Tools Used: Azure Synapse Analytics, Power BI
+**Tools Used**: Azure Synapse Analytics, Power BI
 
 
 ## Prerequisites
