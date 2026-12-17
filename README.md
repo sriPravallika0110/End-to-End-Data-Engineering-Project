@@ -44,8 +44,8 @@ Tools Used: Azure Synapse Analytics, Power BI
 ## Setup Instructions
 
 
-**1. Create an Azure Data Factory Instance**
-Navigate to Azure Portal:
+**1. Create an Azure Data Factory Instance Navigate to Azure Portal:**
+
 
 Log in to the Azure Portal.
 Create Data Factory:
@@ -60,8 +60,8 @@ Region: Select your preferred region.
 Click "Review + create" and then "Create".
 
 
-**2. Set Up Azure Data Lake Storage Gen2**
-Create Storage Account:
+**2. Set Up Azure Data Lake Storage Gen2 Create Storage Account:**
+
 
 In the Azure Portal, click on "Create a resource".
 Search for "Storage account" and select it.
@@ -84,8 +84,8 @@ silver
 gold
 
 
-**3. Configure Linked Services in Azure Data Factory**
-Access ADF Studio:
+**3. Configure Linked Services in Azure Data Factory Access ADF Studio:**
+
 
 Navigate to your Data Factory instance.
 Click on "Launch Studio" to open Azure Data Factory Studio.
@@ -107,8 +107,8 @@ Storage Account Name: Select your storage account.
 Test Connection and Create.
 
 
-**4. Create Datasets**
-Source Dataset (HTTP):
+**4. Create Datasets Source Dataset (HTTP):**
+
 
 Go to the "Author" tab.
 Under "Datasets", click "+ New".
@@ -132,8 +132,8 @@ Parameters: Add parameters for folderPath and fileName.
 Dynamic Content: Use the parameters in the dataset.
 
 
-**5. Build Pipelines**
-Static Pipeline (Initial Setup):
+**5. Build Pipelines Static Pipeline (Initial Setup):**
+
 
 Under "Pipelines", click "+ New pipeline".
 Name: CopyRawData
@@ -154,8 +154,8 @@ Inside ForEach:
 Copy Activity: Use parameters to dynamically set relativeURL and sink paths.
 Debug and Publish: Test the dynamic pipeline with multiple files.
 
-**6. Transform Data with Azure Databricks**
-Create Databricks Workspace:
+**6. Transform Data with Azure Databricks Create Databricks Workspace:**
+
 
 In the Azure Portal, create an Azure Databricks workspace.
 Launch the workspace and create a new cluster.
@@ -166,8 +166,7 @@ Perform data cleaning, enrichment, and transformations using Spark.
 Write transformed data to the gold layer.
 
 
-**7. Set Up Azure Synapse Analytics**
-Create Synapse Workspace:
+**7. Set Up Azure Synapse Analytics Create Synapse Workspace:**
 
 In the Azure Portal, create an Azure Synapse Analytics workspace.
 Set up necessary SQL pools.
@@ -177,8 +176,8 @@ Load transformed data from the gold layer into Synapse.
 Create necessary tables and views for analysis.
 
 
-**8. Integrate with Power BI**
-Connect Synapse to Power BI:
+**8. Integrate with Power BI Connect Synapse to Power BI:**
+
 
 Open Power BI Desktop.
 Connect to Azure Synapse Analytics.
