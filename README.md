@@ -195,7 +195,8 @@ Publish your Power BI reports to the Power BI service for sharing with stakehold
 4. Clean data stored in Azure SQL DB or Synapse
 5. Power BI connects to SQL/Synapse for reporting
 
-<img width="1605" height="667" alt="image" src="https://github.com/user-attachments/assets/7f0d3a67-2fab-46c8-8242-cc3686b295ee" />
+<img width="2086" height="822" alt="image" src="https://github.com/user-attachments/assets/b00c9c1c-de2d-409e-b00f-c30b0c7723b1" />
+
 
 
 ---
